@@ -13,5 +13,3 @@ FROM harvests_dryseason_mini;
 SELECT *
 FROM seed_harvest_analysis_ds;
 
-
-
