@@ -1,0 +1,6 @@
+Why these columns?
+Crop Identification & Distribution (Crops_drySeason): Captures crop types and plot coverage to analyze how dry-season harvest quantities vary across different crops.
+
+Seed Characteristics & Sources (seed_use_dryseason): Tracks modern vs. traditional varieties and specific sourcing channels (home-produced vs. market/company) to examine how seed use varies by crop and correlates with planting scales.
+
+Harvest Dispositions (Harvest_drySeason): Details quantities sold, consumed, saved, or lost to evaluate associations between seed inputs and harvested output.
