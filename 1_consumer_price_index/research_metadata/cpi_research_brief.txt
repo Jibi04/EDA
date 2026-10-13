@@ -1,0 +1,351 @@
+# Research Brief: Nigeria Consumer Price Index (CPI) — May and June 2025
+
+## 1. Research Theme
+
+Analysis of Consumer Price Index and Inflation Trends in Nigeria: A Comparison of May and June 2025
+
+## 2. Background
+
+Inflation refers to a sustained increase in the general price level of goods and services over time. When prices increase, the purchasing power of money decreases, meaning consumers need more money to purchase the same quantity of goods and services.
+
+The Consumer Price Index (CPI) measures changes in the prices of a representative basket of goods and services consumed by households. It is one of the major indicators used to monitor inflation and understand changes in the cost of living.
+
+The National Bureau of Statistics (NBS) publishes monthly CPI reports for Nigeria. These reports provide information on headline inflation, food inflation, core inflation, and other price indices. They also contain breakdowns by geographical location and expenditure categories.
+
+This research will use the May and June 2025 CPI publications to investigate changes in Nigeria's inflation situation over the two months. Rather than merely reporting inflation figures, the analysis will examine which categories contributed to observed changes, how food and non-food prices behaved, and whether inflation trends differed between urban and rural areas.
+
+The findings can help explain the nature of inflation during this period and demonstrate how publicly available economic data can be used to answer practical research questions.
+
+Data source: National Bureau of Statistics (NBS), Nigeria.
+
+- [May 2025 CPI Tables (Excel)](https://microdata.nigerianstat.gov.ng/index.php/catalog/154/download/1233)
+- [June 2025 CPI Tables (Excel)](https://microdata.nigerianstat.gov.ng/index.php/catalog/154/download/1255)
+- [May 2025 CPI Report (PDF)](https://microdata.nigerianstat.gov.ng/index.php/catalog/154/download/1232)
+- [June 2025 CPI Report (PDF)](https://microdata.nigerianstat.gov.ng/index.php/catalog/154/download/1254)
+- [Official NBS CPI data collection](https://microdata.nigerianstat.gov.ng/index.php/catalog/154)
+
+## 3. Research Objectives
+
+The primary objective is to analyze changes in Nigeria's consumer price indices between May and June 2025.
+
+The specific objectives are to:
+
+1. Compare headline inflation indicators for May and June 2025.
+2. Examine changes in food and core inflation.
+3. Identify expenditure categories with the largest increases or decreases in their price indices.
+4. Compare inflation patterns between urban and rural areas.
+5. Investigate whether monthly price changes differ substantially across expenditure categories.
+6. Communicate the findings through statistical summaries and visualizations.
+
+## 4. Proposed Research Questions
+
+These questions should guide the analysis before selecting charts or writing code.
+
+### Research Question 1: How did Nigeria's inflation situation change between May and June 2025?
+
+Purpose: Establish the overall direction and magnitude of inflation during the period.
+
+Possible variables:
+
+- Headline inflation rate
+- Month-on-month inflation rate
+- Year-on-year inflation rate
+- CPI index, where available
+
+Possible analysis:
+
+- Compare May and June headline inflation figures.
+- Calculate the percentage-point change in inflation rates.
+- Visualize the changes using a bar chart or line chart.
+
+Important distinction: A change in the inflation rate is not the same as a change in the CPI index. Inflation measures the rate of price change, while the CPI index represents the price level relative to a reference period.
+
+### Research Question 2: How did food inflation compare with core inflation between May and June 2025?
+
+Purpose: Investigate whether food prices and the prices of other goods and services followed similar trends.
+
+Possible variables:
+
+- Food inflation rate
+- Core inflation rate
+- Headline inflation rate
+- Food CPI index
+- Core CPI index
+
+Possible analysis:
+
+- Compare food and core inflation across the two months.
+- Calculate the difference between food and core inflation.
+- Determine whether the gap widened or narrowed in June.
+- Use grouped bar charts to compare the indicators.
+
+This question is relevant because food represents a major component of household expenditure in Nigeria. However, food inflation alone does not describe the entire cost-of-living situation.
+
+### Research Question 3: Which expenditure categories experienced the largest changes in CPI between May and June 2025?
+
+Purpose: Identify the categories associated with the largest observed price-index movements.
+
+Possible categories include:
+
+- Food and non-alcoholic beverages
+- Housing, water, electricity, gas and other fuels
+- Transport
+- Clothing and footwear
+- Health
+- Education
+- Restaurants and accommodation services
+
+The final categories should be determined by the tables available in the downloaded workbooks.
+
+Possible analysis:
+
+1. Extract the May and June index values for comparable categories.
+2. Match the same categories across both months.
+3. Calculate the absolute change in index points.
+4. Calculate the percentage change in the index.
+5. Rank categories by their changes.
+6. Visualize the highest and lowest changes.
+
+For a category with a May index of 120 and a June index of 123:
+
+\\[ \text{Percentage Change} = \frac{123-120}{120}\times100 =2.5\\% \\]
+
+This means the index increased by 2.5% between the two months.
+
+Interpretation caution: The category with the largest increase in its index is not necessarily the category that contributed the most to overall inflation. Contribution depends on factors such as expenditure weights and the statistical method used to calculate the aggregate index.
+
+### Research Question 4: Were inflation patterns different between urban and rural areas?
+
+Purpose: Examine whether the published price indicators show different inflation patterns across locations.
+
+Possible variables:
+
+- Urban CPI index
+- Rural CPI index
+- Urban inflation rates
+- Rural inflation rates
+- Month of observation
+
+Possible analysis:
+
+- Compare the May and June urban indices.
+- Compare the May and June rural indices.
+- Calculate the urban-rural difference.
+- Visualize both series using a line chart or grouped bar chart.
+
+This can provide insight into geographical differences in price movements. However, differences in published indices do not automatically explain why those differences occurred.
+
+### Research Question 5: Did all expenditure categories experience price increases during the period?
+
+Purpose: Investigate whether the movement in the overall CPI was consistent across expenditure categories.
+
+Possible analysis:
+
+- Calculate the percentage change in each comparable category index.
+- Count how many categories increased, decreased, or remained unchanged.
+- Calculate the proportion of categories in each group.
+- Visualize the distribution of category-level changes.
+
+This question can reveal whether the overall movement was broad-based or concentrated in a smaller number of categories.
+
+## 5. Dataset Metadata
+
+| Metadata field          | Description                                                               |
+| ----------------------- | ------------------------------------------------------------------------- |
+| Dataset title           | Nigeria Consumer Price Index (CPI)                                        |
+| Producer                | National Bureau of Statistics, Nigeria                                    |
+| Country                 | Nigeria                                                                   |
+| Reference period        | May and June 2025                                                         |
+| Frequency               | Monthly                                                                   |
+| Data format             | Excel tables and PDF reports                                              |
+| Dataset reference       | NGA-NBS-CPI                                                               |
+| Main subject            | Consumer prices and inflation                                             |
+| Classification          | COICOP 2018 expenditure classification                                    |
+| Product coverage        | The NBS metadata describes 934 product varieties                          |
+| Weight reference period | 2023                                                                      |
+| CPI reference base      | 2024 price-reference base                                                 |
+| Main use                | Comparing consumer price movements across time, categories, and locations |
+
+The NBS rebased the CPI from the previous 2009 reference base to a 2024 price-reference base, using 2023 as the weight reference period. Therefore, the May and June 2025 figures should be taken from the same revised CPI series, rather than mixed with older figures from the previous series without checking comparability.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://microdata.nigerianstat.gov.ng\&sz=32)
+
+Consumer Price Index and Inflation
+
++1
+
+
+
+## 6. Proposed Variables
+
+The exact variable names should be confirmed from the Excel workbooks before analysis begins.
+
+| Variable                 | Type                   | Purpose                                                                                 |
+| ------------------------ | ---------------------- | --------------------------------------------------------------------------------------- |
+| Month                    | Categorical or date    | Distinguishes May from June                                                             |
+| CPI category             | Categorical            | Identifies the expenditure category                                                     |
+| CPI index                | Numerical              | Measures the relative price level                                                       |
+| Headline inflation       | Numerical              | Measures overall inflation                                                              |
+| Food inflation           | Numerical              | Measures inflation associated with food                                                 |
+| Core inflation           | Numerical              | Measures inflation excluding specified volatile items, according to the NBS methodology |
+| Urban index or inflation | Numerical              | Supports urban comparisons                                                              |
+| Rural index or inflation | Numerical              | Supports rural comparisons                                                              |
+| Year-on-year inflation   | Numerical              | Compares prices with the same period in the previous year                               |
+| Month-on-month inflation | Numerical              | Compares prices with the preceding month                                                |
+| Expenditure weight       | Numerical, if supplied | Helps explain the relative importance of a category                                     |
+
+Not every table will contain all these variables. Some may contain index values, others inflation rates, and others geographical or expenditure-category breakdowns. The analysis should preserve these distinctions.
+
+## 7. Data Preparation and Cleaning
+
+Before answering the research questions, the data should be prepared systematically.
+
+### Step 1: Inspect the workbooks
+
+- List the worksheets in both Excel files.
+- Identify which sheets contain national headline indicators, category-level indices, and geographical breakdowns.
+- Check the date and units associated with each table.
+- Identify footnotes and definitions.
+
+### Step 2: Extract the relevant tables
+
+Avoid combining every table immediately. Select only the tables required for the chosen research questions.
+
+For a manageable project, start with:
+
+1. National headline, food, and core indicators.
+2. Expenditure-category indices.
+3. Urban and rural indicators, if comparable values are available.
+
+### Step 3: Clean the data
+
+Check for:
+
+- Missing values
+- Duplicate categories
+- Inconsistent category names
+- Numbers stored as text
+- Footnotes mixed with numerical values
+- Different units or reference periods
+- Differences in category coverage between the two workbooks
+
+### Step 4: Combine the monthly data
+
+Create a consistent structure containing the month, category, index value, and any relevant inflation measures.
+
+For example:
+
+| Month     | Category  | CPI index                |
+| --------- | --------- | ------------------------ |
+| May 2025  | Food      | Value from May workbook  |
+| June 2025 | Food      | Value from June workbook |
+| May 2025  | Transport | Value from May workbook  |
+| June 2025 | Transport | Value from June workbook |
+
+The table above illustrates the intended structure; the values should be extracted from the official workbooks rather than filled with assumed figures.
+
+### Step 5: Validate the prepared data
+
+Confirm that:
+
+- Each category is matched correctly across months.
+- Index values are not confused with inflation rates.
+- All figures use compatible definitions.
+- Calculated results agree with the published report where the same indicators are available.
+
+## 8. Statistical Analysis and Mathematical Methods
+
+The following methods are appropriate for the research questions.
+
+### A. Absolute change
+
+\\[ \Delta CPI = CPI\_{\text{June}}-CPI\_{\text{May}} \\]
+
+This measures the change in index points.
+
+### B. Percentage change in the CPI index
+
+\\[ \\%\Delta CPI = \frac{CPI\_{\text{June}}-CPI\_{\text{May}}} {CPI\_{\text{May}}}\times100 \\]
+
+This expresses the index change relative to May.
+
+### C. Percentage-point change in inflation
+
+\\[ \Delta r = r\_{\text{June}}-r\_{\text{May}} \\]
+
+For example, if an inflation rate changes from 1.5% to 1.7%, the increase is 0.2 percentage points, not 0.2%.
+
+### D. Descriptive statistics
+
+Depending on the structure and coverage of the selected data, calculate:
+
+- Mean category-level percentage change
+- Median category-level percentage change
+- Minimum and maximum change
+- Range
+- Standard deviation
+- Number and proportion of categories with increasing or decreasing indices
+
+These statistics summarize how price movements varied across categories. They should not be presented as household-level statistics because the observations represent published price indices, not individual households.
+
+### E. Ranking
+
+Rank expenditure categories by their percentage changes to identify the categories with the largest and smallest observed movements.
+
+### F. Hypothesis testing: Is there a difference in category-level changes?
+
+If a sufficient number of comparable categories is available, a paired statistical test may be considered.
+
+For example:
+
+- Null hypothesis, \\(H_0\\): The mean change in category-level CPI indices between May and June is zero.
+- Alternative hypothesis, \\(H_1\\): The mean change in category-level CPI indices between May and June is not zero.
+
+A paired test would use the change for each matched category. However, this requires careful interpretation: expenditure categories are not necessarily independent observations, and a test across categories does not establish statistical significance for Nigeria's entire inflation process.
+
+Recommendation: Make descriptive analysis the main focus. Use hypothesis testing only if the data structure, sample size, and assumptions justify it. With only two monthly observations, it would be inappropriate to claim a reliable long-term inflation trend or forecast.
+
+## 9. Proposed Visualizations
+
+| Visualization        | Purpose                                                    |
+| -------------------- | ---------------------------------------------------------- |
+| Grouped bar chart    | Compare May and June headline, food, and core inflation    |
+| Line chart           | Show May-to-June changes for selected CPI indicators       |
+| Horizontal bar chart | Rank expenditure categories by percentage change           |
+| Diverging bar chart  | Separate categories with increasing and decreasing indices |
+| Grouped bar chart    | Compare urban and rural indicators                         |
+| Histogram            | Examine the distribution of category-level changes         |
+| Summary table        | Present the principal numerical findings                   |
+
+Each visualization should answer a research question. Avoid creating charts simply because the software supports them.
+
+## 10. Expected Outputs
+
+The completed analysis should produce:
+
+1. A cleaned dataset containing the selected May and June 2025 CPI indicators.
+2. A documented data-cleaning and preparation workflow.
+3. A comparison of headline, food, and core inflation.
+4. A ranking of expenditure categories by their observed index changes.
+5. An urban-rural comparison, where supported by the data.
+6. Statistical summaries and appropriate visualizations.
+7. Written interpretations that distinguish observed results from possible explanations.
+8. A concise dashboard or report presenting the findings.
+
+## 11. Scope and Limitations
+
+This research focuses on May and June 2025. It can describe short-term differences between those months, but it cannot independently establish long-term inflation trends, explain the causes of inflation, or measure changes in individual household welfare.
+
+The analysis will also depend on the availability and comparability of tables in the official Excel files. A category's index movement does not, by itself, reveal its contribution to headline inflation. Claims about causes, such as exchange rates, transport costs, or supply shortages, would require additional data and supporting evidence.
+
+## 12. Recommended Project Scope
+
+For a manageable SIWES project, prioritize three analyses:
+
+1. Headline, food, and core inflation: What changed between May and June?
+2. Expenditure categories: Which categories experienced the largest increases or decreases in their CPI indices?
+3. Urban versus rural indicators: Were the observed changes similar across both locations?
+
+These three analyses are sufficient to demonstrate data extraction, cleaning, validation, feature creation, descriptive statistics, visualization, and research interpretation.
+
+The guiding principle is to investigate the data before choosing the charts or statistical methods. First establish what the published tables measure, then formulate the precise comparisons, calculate the results, and explain what the evidence supports.
