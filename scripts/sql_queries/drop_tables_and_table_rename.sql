@@ -15,6 +15,14 @@ DROP TABLE IF EXISTS plots_dryseason;
 DROP TABLE IF EXISTS seed_use_ds;
 DROP TABLE IF EXISTS crops_ds;
 DROP TABLE IF EXISTS harvest_ds;
+DROP TABLE IF EXISTS plot_and_input;
+DROP TABLE IF EXISTS seed_harvest_analysis_ds;
+
+DROP TABLE IF EXISTS seed_use_per_crop;
+DROP TABLE IF EXISTS seed_source_research;
+DROP TABLE IF EXISTS seed_use_harvest_dryseason_table;
+DROP TABLE IF EXISTS seed_use_crops_table;
+DROP TABLE IF EXISTS seed_harvest;
 
 ALTER TABLE "10_plots_dryseason_col_renamed"
 RENAME TO plots_dryseason;
