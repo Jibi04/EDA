@@ -897,6 +897,30 @@ FROM seed_use_mudu_based_harvest;
 	4. fit regression models
 	5. investigate unusual observations.
 */
+SELECT 
+	*
+FROM seed_use_kg_based_harvest
+WHERE 
+total_harvest_quantity_kg IS NULL OR
+computed_total_quantity_of_seeds_planted_kg IS NULL;
+
+SELECT COUNT(*) total_rows
+FROM seed_use_kg_based_harvest;
+
+-- Variable Distributions.
+SELECT 
+	COUNT(computed_total_quantity_of_seeds_planted_kg) no_observations_seeds_planted,
+	COUNT(total_harvest_quantity_kg) no_observations_harvest,
+	AVG(computed_total_quantity_of_seeds_planted_kg) mean_seeds_quantity,
+	AVG(total_harvest_quantity_kg) mean_harvest_quantity,
+	MAX(computed_total_quantity_of_seeds_planted_kg) max_seeds_quantity,
+	MAX(total_harvest_quantity_kg) max_harvest_quantity,
+	MIN(computed_total_quantity_of_seeds_planted_kg) min_seeds_quantity,
+	MIN(total_harvest_quantity_kg) min_harvest_quantity
+FROM seed_use_kg_based_harvest
+WHERE 
+	total_harvest_quantity_kg > 0.0 AND
+	computed_total_quantity_of_seeds_planted_kg > 0.0;
 
 /*
 RQ3.1 — Is seed quantity associated with harvest quantity?
