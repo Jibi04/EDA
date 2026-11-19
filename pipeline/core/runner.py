@@ -2,13 +2,16 @@ import argparse
 import time
 import yaml
 import logging
+import json
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
 from theodore.app.EDA.pipeline.core.base import BaseStage, PipelineContext
 from theodore.app.EDA.pipeline.stages.ingester import Ingester
+from theodore.app.EDA.pipeline.stages.profiler import Profiler
 
 STAGES_REGISTRY: dict[str, type[BaseStage]] = {
-    "ingest": Ingester
+    "ingest": Ingester,
+    "profile": Profiler
 }
 
 DATA_PATH = Path(__file__).parents[1] / "data"
@@ -28,9 +31,9 @@ class PipelineRunner:
     def _load_config(self) -> dict:
         p = Path(self.config_path).expanduser().resolve()
         if not p.exists():
-            raise FileNotFoundError("Configuration file not found: %s", self.config_path)
+            raise FileNotFoundError(f"Configuration file not found: {self.config_path}")
 
-        with open(p, "r") as f:
+        with open(p, "r", encoding="utf-8") as f:
             return yaml.safe_load(f)
 
     def _setup_logger(self) -> None:
@@ -53,18 +56,18 @@ class PipelineRunner:
             metadata = {},
             df_metadata = {}
         )
-        start_time = time.time()
+        start_time = time.perf_counter()
         stages_to_run = context.config.get('stages_to_run', [])
         for stage in stages_to_run:
             if stage not in STAGES_REGISTRY:
-                raise ValueError("Unknown stage registered in config %s: update the stages registry or check your yaml config.", stage)
+                raise ValueError(f"Unknown stage registered in config {stage}: update the stages registry or check your yaml config.")
 
             stage_class = STAGES_REGISTRY[stage]
             stage_instance = stage_class(config=context.config)
             self.logger.info("Handing off context to stage: %s", stage)
             context = stage_instance.execute(context)
-        duration = time.time() - start_time
-        self.logger.info("Pipline Completed in %ss", f"{duration}:.2f")
+        duration = time.perf_counter() - start_time
+        self.logger.info("Pipeline Completed in %ss", f"{duration:.2f}")
         return context
 
 
@@ -78,4 +81,5 @@ if __name__ == "__main__":
     print("********************************************************")
     print("\t\tHurrah")
     print("********************************************************")
-    print(context)
+    # print(json.dumps(context.df_metadata, indent=4, allow_nan=True, skipkeys=True))
+    print(json.dumps(context.metrics, indent=4))
