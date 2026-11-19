@@ -1,0 +1,64 @@
+# YAML configuration
+# Yaml template
+
+# Pipeline Execution Metadata
+pipeline_name: "generic_automated_analytics"
+version: "1.0"
+environment: "development"
+
+# 1. Ingestion & I/O Settings
+io:
+  input_path: "data/13_Seed_use_drySeason.dta"
+  output_dir: "data/processed/"
+  artifact_dir: "artifacts/models/" # dir to store models, and non-table data
+
+# 2. Custom dataframe parameters to pass on file load
+other_params:
+  -
+
+# 3. Execution Flags (Control which stages run)
+stages_to_run:
+ - ingest # default
+  # - profiling
+  # - preprocessing
+  # - analytics
+
+# 4. Profiling Configuration
+profiling:
+  compute_z_scores: true
+  z_score_threshold: 3.0
+  check_missing_values: true
+  export_html_report: true
+
+# 5. Preprocessing Configuration (Generic Rules)
+preprocessing:
+  handle_missing:
+    strategy: "median"  # options: mean, median, drop, constant
+    fill_value: null
+    
+  categorical_encoding:
+    method: "one-hot"  # options: one-hot, label
+    max_categories: 10
+    
+  scaling:
+    method: "standard"  # options: standard, minmax, none
+
+# 6. Analytics Configuration (Regression & Correlation)
+analytics:
+  correlation:
+    method: "pearson"  # options: pearson, spearman
+    threshold: 0.75    # flag high collinearity pairs above this
+    
+  regression:
+    target_column: "harvest_yield_kg"
+    model_type: "linear"  # options: linear, ridge, lasso
+    test_size: 0.2
+    random_state: 42
+    evaluate_metrics:
+      - "rmse"
+      - "mae"
+      - "r2"
+
+# 7. Exception handling
+exceptions:
+  raise: true 
