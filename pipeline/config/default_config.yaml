@@ -30,17 +30,17 @@ profiling:
   export_html_report: true
 
 # 5. Preprocessing Configuration (Generic Rules)
-preprocessing:
-  handle_missing:
-    strategy: "median"  # options: mean, median, drop, constant
-    fill_value: null
+preprocessing: null
+  # handle_missing:
+  #   strategy: "median"  # options: mean, median, drop, constant
+  #   fill_value: null
     
-  categorical_encoding:
-    method: "one-hot"  # options: one-hot, label
-    max_categories: 10
+  # categorical_encoding:
+  #   method: "one-hot"  # options: one-hot, label
+  #   max_categories: 10
     
-  scaling:
-    method: "standard"  # options: standard, minmax, none
+  # scaling:
+  #   method: "standard"  # options: standard, minmax, none
 
 # 6. Analytics Configuration (Regression & Correlation)
 analytics: null
