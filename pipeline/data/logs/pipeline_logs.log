@@ -1,8 +1,0 @@
-2026-11-19 07:27:56 [INFO] PipelineRunner: Initializing Pipeline execution generic_automated_analytics
-2026-11-19 07:27:56 [INFO] PipelineRunner: Handing off context to stage: ingest
-2026-11-19 07:27:56 [INFO] Ingester: Starting stage: Ingester
-2026-11-19 07:27:56 [INFO] Ingester: Ingester stage starting
-2026-11-19 07:27:56 [INFO] Ingester: loading raw dataset from data/10_plots_dryseason_col_renamed.csv
-2026-11-19 07:27:56 [INFO] Ingester: Successfully loaded dataset with shape (26524, 25)
-2026-11-19 07:27:56 [INFO] Ingester: Stage Completed: Ingester in 0.16681694984436035:.2fs
-2026-11-19 07:27:56 [INFO] PipelineRunner: Pipline Completed in 0.16781282424926758:.2fs
