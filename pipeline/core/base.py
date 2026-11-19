@@ -30,8 +30,8 @@ class PipelineContext:
     artifacts: dict
     metrics: dict
     metadata: dict[str, StageModel]
+    df_metadata: dict
     df: pd.DataFrame | None = None
-    df_metadata: dict | None = None
 
 
 class BaseStage(ABC):
@@ -44,7 +44,7 @@ class BaseStage(ABC):
         :param: context
         calls stage, records stage duration, catches errors that bubbles up and logs them.
         """
-        start_time = time.time()
+        start_time = time.perf_counter()
         stage_name = self.__class__.__name__
         stage_metadata = StageMetadata(stage=stage_name, status=StageStatus.STARTING)
         self.logger.info("Starting stage: %s", stage_name)
@@ -52,10 +52,10 @@ class BaseStage(ABC):
             context = self._execute(context)
             stage_metadata.status = StageStatus.COMPLETED
             
-            duration = time.time() - start_time
+            duration = time.perf_counter() - start_time
             stage_metadata.duration = duration
             context.metadata[stage_name] = asdict(stage_metadata)
-            self.logger.info("Stage Completed: %s in %ss", stage_name, f"{duration}:.2f")
+            self.logger.info("Stage Completed: %s in %.2fs", stage_name, duration)
             return context
         except Exception as e:
             stage_metadata.status = StageStatus.FAILED
